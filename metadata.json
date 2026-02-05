@@ -1,0 +1,7 @@
+{
+  "name": "VUS Exam Grader AI",
+  "description": "An AI-powered grading assistant for VUS English teachers to automatically score student papers against answer keys with skill breakdown and detailed feedback.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
